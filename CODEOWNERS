@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @clarissa-dev-codes
+/src/backend/database.py      @clarissa-dev-codes
+/src/backend/routers/auth.py  @clarissa-dev-codes
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @clarissa-dev-codes
